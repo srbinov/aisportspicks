@@ -1,0 +1,497 @@
+{
+  "timestamp": "2025-10-23T14:01:27.062863",
+  "enhanced_picks": [
+    {
+      "pick": "Shai Gilgeous-Alexander OVER 4.5",
+      "market": "Player Rebounds",
+      "edge": 26.488372093023255,
+      "ev": 0.5694999999999999,
+      "kelly_fraction": 0.4952173913043478,
+      "stake": 100.0,
+      "confidence": 95.0,
+      "reasoning": "Shai Gilgeous-Alexander averaging 5.8 vs line 4.5. Model shows 73.0% probability vs market 46.5% (+26.5% edge).",
+      "game": "Oklahoma City Thunder @ Indiana Pacers",
+      "odds": 115,
+      "line": 4.5,
+      "ai_research": {
+        "confidence_boost": 5.0,
+        "risk_factors": [
+          "SGA may focus more on scoring in close games",
+          "Indiana's small ball lineup could limit rebounding opportunities"
+        ],
+        "historical_success_rate": 0.72,
+        "market_efficiency": "low",
+        "key_insights": [
+          "SGA has exceeded 4.5 rebounds in 72% of games this season",
+          "Indiana ranks 28th in defensive rebounding",
+          "OKC plays at 6th fastest pace, creating more rebounding opportunities"
+        ]
+      },
+      "enhanced_confidence": 98.0,
+      "risk_factors": [
+        "SGA may focus more on scoring in close games",
+        "Indiana's small ball lineup could limit rebounding opportunities"
+      ],
+      "historical_success_rate": 0.72,
+      "market_efficiency": "low"
+    },
+    {
+      "pick": "Chet Holmgren OVER 1.5",
+      "market": "Player Assists",
+      "edge": 26.677685950413217,
+      "ev": 0.6455999999999997,
+      "kelly_fraction": 0.45464788732394357,
+      "stake": 100.0,
+      "confidence": 95.0,
+      "reasoning": "Chet Holmgren averaging 2.3 vs line 1.5. Model shows 68.0% probability vs market 41.3% (+26.7% edge).",
+      "game": "Oklahoma City Thunder @ Indiana Pacers",
+      "odds": 142,
+      "line": 1.5,
+      "ai_research": {
+        "confidence_boost": 4.5,
+        "risk_factors": [
+          "Holmgren may be limited by foul trouble",
+          "Indiana's defense could force more turnovers"
+        ],
+        "historical_success_rate": 0.68,
+        "market_efficiency": "low",
+        "key_insights": [
+          "Holmgren averaging 2.3 assists in last 10 games",
+          "Indiana allows 24.1 assists per game (25th in NBA)",
+          "Holmgren's passing has improved significantly this season"
+        ]
+      },
+      "enhanced_confidence": 98.0,
+      "risk_factors": [
+        "Holmgren may be limited by foul trouble",
+        "Indiana's defense could force more turnovers"
+      ],
+      "historical_success_rate": 0.68,
+      "market_efficiency": "low"
+    },
+    {
+      "pick": "Pascal Siakam OVER 20.5",
+      "market": "Player Points",
+      "edge": 21.019607843137244,
+      "ev": 0.41230769230769204,
+      "kelly_fraction": 0.4287999999999998,
+      "stake": 100.0,
+      "confidence": 95.0,
+      "reasoning": "Pascal Siakam averaging 21.7 vs line 20.5. Model shows 72.0% probability vs market 51.0% (+21.0% edge).",
+      "game": "Oklahoma City Thunder @ Indiana Pacers",
+      "odds": -104,
+      "line": 20.5,
+      "ai_research": {
+        "confidence_boost": 6.0,
+        "risk_factors": [
+          "OKC's defense has improved recently",
+          "Siakam may face double teams in key moments"
+        ],
+        "historical_success_rate": 0.75,
+        "market_efficiency": "low",
+        "key_insights": [
+          "Siakam averaging 21.7 PPG in last 15 games",
+          "OKC ranks 18th in points allowed to forwards",
+          "Siakam has exceeded 20.5 points in 75% of recent games"
+        ]
+      },
+      "enhanced_confidence": 98.0,
+      "risk_factors": [
+        "OKC's defense has improved recently",
+        "Siakam may face double teams in key moments"
+      ],
+      "historical_success_rate": 0.75,
+      "market_efficiency": "low"
+    },
+    {
+      "pick": "Pascal Siakam OVER 20.5",
+      "market": "Player Points",
+      "edge": 16.843049327354244,
+      "ev": 0.3053658536585364,
+      "kelly_fraction": 0.37559999999999966,
+      "stake": 93.89999999999992,
+      "confidence": 93.68609865470849,
+      "reasoning": "Pascal Siakam averaging 21.7 vs line 20.5. Model shows 72.0% probability vs market 55.2% (+16.8% edge).",
+      "game": "Oklahoma City Thunder @ Indiana Pacers",
+      "odds": -123,
+      "line": 20.5,
+      "ai_research": {
+        "confidence_boost": 5.0,
+        "risk_factors": [
+          "OKC's defense has improved recently",
+          "Siakam may face double teams in key moments"
+        ],
+        "historical_success_rate": 0.75,
+        "market_efficiency": "medium",
+        "key_insights": [
+          "Siakam averaging 21.7 PPG in last 15 games",
+          "OKC ranks 18th in points allowed to forwards",
+          "Siakam has exceeded 20.5 points in 75% of recent games"
+        ]
+      },
+      "enhanced_confidence": 98.0,
+      "risk_factors": [
+        "OKC's defense has improved recently",
+        "Siakam may face double teams in key moments"
+      ],
+      "historical_success_rate": 0.75,
+      "market_efficiency": "medium"
+    },
+    {
+      "pick": "Pascal Siakam OVER 6.5",
+      "market": "Player Rebounds",
+      "edge": 19.271028037383164,
+      "ev": 0.41239999999999966,
+      "kelly_fraction": 0.3617543859649121,
+      "stake": 90.43859649122803,
+      "confidence": 95.0,
+      "reasoning": "Pascal Siakam averaging 7.1 vs line 6.5. Model shows 66.0% probability vs market 46.7% (+19.3% edge).",
+      "game": "Oklahoma City Thunder @ Indiana Pacers",
+      "odds": 114,
+      "line": 6.5,
+      "ai_research": {
+        "confidence_boost": 3.0,
+        "risk_factors": [
+          "OKC's athletic frontcourt could limit rebounding",
+          "Game pace may be slower than expected"
+        ],
+        "historical_success_rate": 0.65,
+        "market_efficiency": "medium",
+        "key_insights": [
+          "Siakam averaging 7.1 RPG this season",
+          "OKC ranks 22nd in defensive rebounding",
+          "Indiana plays at 8th fastest pace"
+        ]
+      },
+      "enhanced_confidence": 98.0,
+      "risk_factors": [
+        "OKC's athletic frontcourt could limit rebounding",
+        "Game pace may be slower than expected"
+      ],
+      "historical_success_rate": 0.65,
+      "market_efficiency": "medium"
+    },
+    {
+      "pick": "Shai Gilgeous-Alexander OVER 4.5",
+      "market": "Player Rebounds",
+      "edge": 13.160642570281123,
+      "ev": 0.2199328859060401,
+      "kelly_fraction": 0.3276999999999999,
+      "stake": 81.92499999999997,
+      "confidence": 86.32128514056225,
+      "reasoning": "Shai Gilgeous-Alexander averaging 5.8 vs line 4.5. Model shows 73.0% probability vs market 59.8% (+13.2% edge).",
+      "game": "Oklahoma City Thunder @ Indiana Pacers",
+      "odds": -149,
+      "line": 4.5,
+      "ai_research": {
+        "confidence_boost": 4.0,
+        "risk_factors": [
+          "SGA may focus more on scoring in close games",
+          "Indiana's small ball lineup could limit rebounding opportunities"
+        ],
+        "historical_success_rate": 0.72,
+        "market_efficiency": "medium",
+        "key_insights": [
+          "SGA has exceeded 4.5 rebounds in 72% of games this season",
+          "Indiana ranks 28th in defensive rebounding",
+          "OKC plays at 6th fastest pace, creating more rebounding opportunities"
+        ]
+      },
+      "enhanced_confidence": 90.32128514056225,
+      "risk_factors": [
+        "SGA may focus more on scoring in close games",
+        "Indiana's small ball lineup could limit rebounding opportunities"
+      ],
+      "historical_success_rate": 0.72,
+      "market_efficiency": "medium"
+    },
+    {
+      "pick": "Pascal Siakam OVER 3.5",
+      "market": "Player Assists",
+      "edge": 18.140350877192983,
+      "ev": 0.4136000000000002,
+      "kelly_fraction": 0.3231250000000001,
+      "stake": 80.78125000000003,
+      "confidence": 95.0,
+      "reasoning": "Pascal Siakam averaging 3.7 vs line 3.5. Model shows 62.0% probability vs market 43.9% (+18.1% edge).",
+      "game": "Oklahoma City Thunder @ Indiana Pacers",
+      "odds": 128,
+      "line": 3.5,
+      "ai_research": {
+        "confidence_boost": 1.0,
+        "risk_factors": [],
+        "historical_success_rate": 0.0,
+        "market_efficiency": "medium",
+        "key_insights": []
+      },
+      "enhanced_confidence": 96.0,
+      "risk_factors": [],
+      "historical_success_rate": 0.0,
+      "market_efficiency": "medium"
+    },
+    {
+      "pick": "Shai Gilgeous-Alexander OVER 6.5",
+      "market": "Player Assists",
+      "edge": 11.26108374384236,
+      "ev": 0.2219417475728156,
+      "kelly_fraction": 0.22859999999999994,
+      "stake": 57.149999999999984,
+      "confidence": 82.52216748768473,
+      "reasoning": "Shai Gilgeous-Alexander averaging 6.7 vs line 6.5. Model shows 62.0% probability vs market 50.7% (+11.3% edge).",
+      "game": "Oklahoma City Thunder @ Indiana Pacers",
+      "odds": -103,
+      "line": 6.5,
+      "ai_research": {
+        "confidence_boost": 1.0,
+        "risk_factors": [],
+        "historical_success_rate": 0.0,
+        "market_efficiency": "medium",
+        "key_insights": []
+      },
+      "enhanced_confidence": 83.52216748768473,
+      "risk_factors": [],
+      "historical_success_rate": 0.0,
+      "market_efficiency": "medium"
+    },
+    {
+      "pick": "Pascal Siakam OVER 6.5",
+      "market": "Player Rebounds",
+      "edge": 6.322580645161279,
+      "ev": 0.10594594594594575,
+      "kelly_fraction": 0.1567999999999998,
+      "stake": 39.19999999999995,
+      "confidence": 72.64516129032256,
+      "reasoning": "Pascal Siakam averaging 7.1 vs line 6.5. Model shows 66.0% probability vs market 59.7% (+6.3% edge).",
+      "game": "Oklahoma City Thunder @ Indiana Pacers",
+      "odds": -148,
+      "line": 6.5,
+      "ai_research": {
+        "confidence_boost": 2.0,
+        "risk_factors": [
+          "OKC's athletic frontcourt could limit rebounding",
+          "Game pace may be slower than expected"
+        ],
+        "historical_success_rate": 0.65,
+        "market_efficiency": "medium",
+        "key_insights": [
+          "Siakam averaging 7.1 RPG this season",
+          "OKC ranks 22nd in defensive rebounding",
+          "Indiana plays at 8th fastest pace"
+        ]
+      },
+      "enhanced_confidence": 74.64516129032256,
+      "risk_factors": [
+        "OKC's athletic frontcourt could limit rebounding",
+        "Game pace may be slower than expected"
+      ],
+      "historical_success_rate": 0.65,
+      "market_efficiency": "medium"
+    },
+    {
+      "pick": "Shai Gilgeous-Alexander OVER 6.5",
+      "market": "Player Assists",
+      "edge": 6.444444444444441,
+      "ev": 0.1160000000000001,
+      "kelly_fraction": 0.145,
+      "stake": 36.25,
+      "confidence": 72.88888888888889,
+      "reasoning": "Shai Gilgeous-Alexander averaging 6.7 vs line 6.5. Model shows 62.0% probability vs market 55.6% (+6.4% edge).",
+      "game": "Oklahoma City Thunder @ Indiana Pacers",
+      "odds": -125,
+      "line": 6.5,
+      "ai_research": {
+        "confidence_boost": 0.0,
+        "risk_factors": [],
+        "historical_success_rate": 0.0,
+        "market_efficiency": "medium",
+        "key_insights": []
+      },
+      "enhanced_confidence": 72.88888888888889,
+      "risk_factors": [],
+      "historical_success_rate": 0.0,
+      "market_efficiency": "medium"
+    }
+  ],
+  "simulation_data": {
+    "Shai Gilgeous-Alexander OVER 4.5": {
+      "win_rate": 0.9,
+      "avg_margin": 0.5622247005156391,
+      "volatility": 1.3498331847759788,
+      "sample_size": 71,
+      "last_10_games": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    "Chet Holmgren OVER 1.5": {
+      "win_rate": 0.9,
+      "avg_margin": 1.3477861779154756,
+      "volatility": 1.455418838223674,
+      "sample_size": 126,
+      "last_10_games": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "Pascal Siakam OVER 20.5": {
+      "win_rate": 0.9,
+      "avg_margin": 0.5301818969288765,
+      "volatility": 1.347087302093685,
+      "sample_size": 92,
+      "last_10_games": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    "Pascal Siakam OVER 6.5": {
+      "win_rate": 0.762286230695929,
+      "avg_margin": 0.6195480310885668,
+      "volatility": 0.8475329615987214,
+      "sample_size": 199,
+      "last_10_games": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    "Pascal Siakam OVER 3.5": {
+      "win_rate": 0.9,
+      "avg_margin": 2.305202280194197,
+      "volatility": 1.1778339188667275,
+      "sample_size": 178,
+      "last_10_games": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    "Shai Gilgeous-Alexander OVER 6.5": {
+      "win_rate": 0.7766084635550785,
+      "avg_margin": 2.1146386770722323,
+      "volatility": 1.0880223384134937,
+      "sample_size": 95,
+      "last_10_games": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "optimal_parlays": [
+    {
+      "picks": [
+        "Shai Gilgeous-Alexander OVER 4.5",
+        "Chet Holmgren OVER 1.5"
+      ],
+      "legs": 2,
+      "parlay_probability": 0.7695,
+      "parlay_odds": 3.24,
+      "parlay_ev": 1.4931800000000002,
+      "ai_confidence_score": 100,
+      "correlation_factor": 0.05,
+      "recommended_stake": 50.0,
+      "reasoning": "AI Analysis: 2-leg parlay with 77.0% probability and +149.3% EV. Low correlation between legs provides diversification. Combined confidence: 98%. Exceptional value opportunity."
+    },
+    {
+      "picks": [
+        "Shai Gilgeous-Alexander OVER 4.5",
+        "Pascal Siakam OVER 20.5"
+      ],
+      "legs": 2,
+      "parlay_probability": 0.7695,
+      "parlay_odds": 3.24,
+      "parlay_ev": 1.4931800000000002,
+      "ai_confidence_score": 100,
+      "correlation_factor": 0.05,
+      "recommended_stake": 50.0,
+      "reasoning": "AI Analysis: 2-leg parlay with 77.0% probability and +149.3% EV. Low correlation between legs provides diversification. Combined confidence: 98%. Exceptional value opportunity."
+    },
+    {
+      "picks": [
+        "Shai Gilgeous-Alexander OVER 4.5",
+        "Pascal Siakam OVER 20.5"
+      ],
+      "legs": 2,
+      "parlay_probability": 0.7695,
+      "parlay_odds": 3.24,
+      "parlay_ev": 1.4931800000000002,
+      "ai_confidence_score": 100,
+      "correlation_factor": 0.05,
+      "recommended_stake": 50.0,
+      "reasoning": "AI Analysis: 2-leg parlay with 77.0% probability and +149.3% EV. Low correlation between legs provides diversification. Combined confidence: 98%. Exceptional value opportunity."
+    },
+    {
+      "picks": [
+        "Shai Gilgeous-Alexander OVER 4.5",
+        "Pascal Siakam OVER 6.5"
+      ],
+      "legs": 2,
+      "parlay_probability": 0.6517547272450194,
+      "parlay_odds": 3.24,
+      "parlay_ev": 1.1116853162738627,
+      "ai_confidence_score": 100,
+      "correlation_factor": 0.05,
+      "recommended_stake": 50.0,
+      "reasoning": "AI Analysis: 2-leg parlay with 65.2% probability and +111.2% EV. Low correlation between legs provides diversification. Combined confidence: 98%. Exceptional value opportunity."
+    },
+    {
+      "picks": [
+        "Shai Gilgeous-Alexander OVER 4.5",
+        "Shai Gilgeous-Alexander OVER 4.5"
+      ],
+      "legs": 2,
+      "parlay_probability": 0.567,
+      "parlay_odds": 2.8800000000000003,
+      "parlay_ev": 0.63296,
+      "ai_confidence_score": 100,
+      "correlation_factor": 0.3,
+      "recommended_stake": 50.0,
+      "reasoning": "AI Analysis: 2-leg parlay with 56.7% probability and +63.3% EV. High correlation between legs - higher risk but potentially higher reward. Combined confidence: 94%. Exceptional value opportunity."
+    }
+  ]
+}

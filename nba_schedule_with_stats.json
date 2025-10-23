@@ -1,0 +1,107 @@
+[
+  {
+    "game_info": {
+      "date": "2025-10-09",
+      "time": "2025-10-09T23:30Z",
+      "status": "Scheduled",
+      "home_team": "New York Knicks",
+      "away_team": "Minnesota Timberwolves",
+      "home_abbr": "NYK",
+      "away_abbr": "MIN",
+      "venue": "Madison Square Garden",
+      "game_id": "401812691"
+    },
+    "away_team_players": [],
+    "home_team_players": []
+  },
+  {
+    "game_info": {
+      "date": "2025-10-09",
+      "time": "2025-10-10T00:00Z",
+      "status": "Scheduled",
+      "home_team": "Chicago Bulls",
+      "away_team": "Cleveland Cavaliers",
+      "home_abbr": "CHI",
+      "away_abbr": "CLE",
+      "venue": "United Center",
+      "game_id": "401812692"
+    },
+    "away_team_players": [],
+    "home_team_players": []
+  },
+  {
+    "game_info": {
+      "date": "2025-10-09",
+      "time": "2025-10-10T00:00Z",
+      "status": "Scheduled",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Detroit Pistons",
+      "home_abbr": "MIL",
+      "away_abbr": "DET",
+      "venue": "Fiserv Forum",
+      "game_id": "401812693"
+    },
+    "away_team_players": [],
+    "home_team_players": []
+  },
+  {
+    "game_info": {
+      "date": "2025-10-09",
+      "time": "2025-10-10T00:00Z",
+      "status": "Scheduled",
+      "home_team": "Oklahoma City Thunder",
+      "away_team": "Charlotte Hornets",
+      "home_abbr": "OKC",
+      "away_abbr": "CHA",
+      "venue": "Paycom Center",
+      "game_id": "401812694"
+    },
+    "away_team_players": [],
+    "home_team_players": []
+  },
+  {
+    "game_info": {
+      "date": "2025-10-10",
+      "time": "2025-10-10T12:00Z",
+      "status": "Scheduled",
+      "home_team": "Brooklyn Nets",
+      "away_team": "Phoenix Suns",
+      "home_abbr": "BKN",
+      "away_abbr": "PHX",
+      "venue": "Venetian Arena",
+      "game_id": "401812696"
+    },
+    "away_team_players": [],
+    "home_team_players": []
+  },
+  {
+    "game_info": {
+      "date": "2025-10-10",
+      "time": "2025-10-10T23:00Z",
+      "status": "Scheduled",
+      "home_team": "Toronto Raptors",
+      "away_team": "Boston Celtics",
+      "home_abbr": "TOR",
+      "away_abbr": "BOS",
+      "venue": "Scotiabank Arena",
+      "game_id": "401812697"
+    },
+    "away_team_players": [],
+    "home_team_players": []
+  },
+  {
+    "game_info": {
+      "date": "2025-10-10",
+      "time": "2025-10-10T23:00Z",
+      "status": "Scheduled",
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Orlando Magic",
+      "home_abbr": "PHI",
+      "away_abbr": "ORL",
+      "venue": "Xfinity Mobile Arena",
+      "game_id": "401812698"
+    },
+    "away_team_players": [],
+    "home_team_players": []
+  }
+]

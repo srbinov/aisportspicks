@@ -1,0 +1,167 @@
+{
+  "games_analyzed": 1,
+  "total_games": 1,
+  "all_recommendations": [
+    {
+      "game": {
+        "date": "2025-10-21",
+        "time": "2025-10-21T23:35:00Z",
+        "status": "Scheduled",
+        "home_team": "Oklahoma City Thunder",
+        "away_team": "Houston Rockets",
+        "home_team_id": "1610612760",
+        "away_team_id": "1610612745",
+        "venue": "N/A",
+        "odds_event_id": "bbde7751a144b98ed150d7a5f7dc8f87"
+      },
+      "recommendations": [
+        {
+          "player": "Steven Adams",
+          "stat": "POINTS",
+          "line": 5.5,
+          "historical_avg": 12.4,
+          "games_played": 5,
+          "recommendation": "OVER",
+          "edge": 6.9
+        },
+        {
+          "player": "Kevin Durant",
+          "stat": "POINTS",
+          "line": 23.5,
+          "historical_avg": 28.5,
+          "games_played": 8,
+          "recommendation": "OVER",
+          "edge": 5.0
+        },
+        {
+          "player": "Cason Wallace",
+          "stat": "POINTS",
+          "line": 7.5,
+          "historical_avg": 12.4,
+          "games_played": 5,
+          "recommendation": "OVER",
+          "edge": 4.9
+        },
+        {
+          "player": "Isaiah Hartenstein",
+          "stat": "REBOUNDS",
+          "line": 8.5,
+          "historical_avg": 4.2,
+          "games_played": 5,
+          "recommendation": "UNDER",
+          "edge": 4.3
+        },
+        {
+          "player": "Reed Sheppard",
+          "stat": "POINTS",
+          "line": 8.5,
+          "historical_avg": 12.4,
+          "games_played": 5,
+          "recommendation": "OVER",
+          "edge": 3.9000000000000004
+        },
+        {
+          "player": "Alex Caruso",
+          "stat": "POINTS",
+          "line": 8.5,
+          "historical_avg": 12.4,
+          "games_played": 5,
+          "recommendation": "OVER",
+          "edge": 3.9000000000000004
+        },
+        {
+          "player": "Luguentz Dort",
+          "stat": "POINTS",
+          "line": 9.5,
+          "historical_avg": 12.4,
+          "games_played": 5,
+          "recommendation": "OVER",
+          "edge": 2.9000000000000004
+        },
+        {
+          "player": "Kevin Durant",
+          "stat": "REBOUNDS",
+          "line": 4.5,
+          "historical_avg": 7.2,
+          "games_played": 8,
+          "recommendation": "OVER",
+          "edge": 2.7
+        },
+        {
+          "player": "Steven Adams",
+          "stat": "REBOUNDS",
+          "line": 6.5,
+          "historical_avg": 4.2,
+          "games_played": 5,
+          "recommendation": "UNDER",
+          "edge": 2.3
+        },
+        {
+          "player": "Jabari Smith Jr.",
+          "stat": "REBOUNDS",
+          "line": 6.5,
+          "historical_avg": 4.2,
+          "games_played": 5,
+          "recommendation": "UNDER",
+          "edge": 2.3
+        },
+        {
+          "player": "Amen Thompson",
+          "stat": "REBOUNDS",
+          "line": 6.5,
+          "historical_avg": 4.2,
+          "games_played": 5,
+          "recommendation": "UNDER",
+          "edge": 2.3
+        },
+        {
+          "player": "Amen Thompson",
+          "stat": "POINTS",
+          "line": 14.5,
+          "historical_avg": 12.4,
+          "games_played": 5,
+          "recommendation": "UNDER",
+          "edge": 2.0999999999999996
+        },
+        {
+          "player": "Amen Thompson",
+          "stat": "ASSISTS",
+          "line": 4.5,
+          "historical_avg": 2.8,
+          "games_played": 5,
+          "recommendation": "UNDER",
+          "edge": 1.7000000000000002
+        },
+        {
+          "player": "Alex Caruso",
+          "stat": "REBOUNDS",
+          "line": 2.5,
+          "historical_avg": 4.2,
+          "games_played": 5,
+          "recommendation": "OVER",
+          "edge": 1.7000000000000002
+        },
+        {
+          "player": "Cason Wallace",
+          "stat": "REBOUNDS",
+          "line": 2.5,
+          "historical_avg": 4.2,
+          "games_played": 5,
+          "recommendation": "OVER",
+          "edge": 1.7000000000000002
+        },
+        {
+          "player": "Kevin Durant",
+          "stat": "ASSISTS",
+          "line": 3.5,
+          "historical_avg": 5.1,
+          "games_played": 8,
+          "recommendation": "OVER",
+          "edge": 1.5999999999999996
+        }
+      ],
+      "ai_analysis": "**TOP 3 BEST BETS:**\n\n1. **Kevin Durant POINTS - OVER 23.5**\n    - **Rationale:** Kevin Durant has a historical scoring average of 28.5 points per game, which is significantly higher than the line set at 23.5 points. Durant is a prolific scorer and is capable of putting up big numbers on any given night. Facing the Houston Rockets, who might struggle to contain him defensively, Durant should have ample opportunities to exceed the set line.\n    - **Red Flags / Concerns:** Durant's injury history and potential for load management could be a concern, but if he plays his usual minutes, he should have a good chance to surpass 23.5 points.\n    - **Optimal Betting Strategy:** Given Durant's scoring ability and the favorable matchup, a moderate to high stake on this prop would be advisable. This bet could serve as a cornerstone for your betting strategy for this game.\n\n2. **Reed Sheppard POINTS - OVER 8.5**\n    - **Rationale:** Reed Sheppard has shown the ability to score consistently, with a historical average of 12.4 points per game. The line of 8.5 points seems lower than what Sheppard is capable of, especially if he gets decent playing time and shot opportunities. Against the Oklahoma City Thunder, Sheppard could exploit potential defensive weaknesses and exceed this modest points threshold.\n    - **Red Flags / Concerns:** Sheppard is a rookie, so there might be some variability in his performance. However, his scoring prowess and potential role in the offense make the over 8.5 points a solid bet.\n    - **Optimal Betting Strategy:** Considering Sheppard's scoring potential and the matchup, a moderate stake on this prop could offer good value for this game.\n\n3. **Kevin Durant REBOUNDS - OVER 4.5**\n    - **Rationale:** Kevin Durant has a historical rebounding average of 7.2 rebounds per game, which is well above the set line of 4.5 rebounds. Durant's versatility and length allow him to contribute on the boards effectively, and against the Houston Rockets, he could have opportunities for defensive and offensive rebounds.\n    - **Red Flags / Concerns:** Durant's rebounding numbers can fluctuate based on the team's game plan and matchups. However, given his overall skill set and the potential rebounding opportunities in this game, he should be able to secure"
+    }
+  ],
+  "timestamp": "2025-10-21T13:07:12.508384"
+}

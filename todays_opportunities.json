@@ -1,0 +1,169 @@
+{
+  "date": "2025-10-23T13:53:43.672804",
+  "games_analyzed": 2,
+  "opportunities_found": 18,
+  "opportunities": [
+    {
+      "market": "moneyline",
+      "edge": 32.01593827174748,
+      "ev": 1.1205578395111617,
+      "confidence": 95.0,
+      "odds": 250,
+      "line": null,
+      "reasoning": "Model shows 60.6% probability vs market 28.6% (+32.0% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "moneyline",
+      "edge": 31.601859596799237,
+      "ev": 1.0902641560895736,
+      "confidence": 95.0,
+      "odds": 245,
+      "line": null,
+      "reasoning": "Model shows 60.6% probability vs market 29.0% (+31.6% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "moneyline",
+      "edge": 31.175602137293694,
+      "ev": 1.0599704726679855,
+      "confidence": 95.0,
+      "odds": 240,
+      "line": null,
+      "reasoning": "Model shows 60.6% probability vs market 29.4% (+31.2% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "spread",
+      "edge": 31.3468771366319,
+      "ev": 0.5984403816993364,
+      "confidence": 95.0,
+      "odds": -110,
+      "line": -7.5,
+      "reasoning": "Model shows 83.7% probability vs market 52.4% (+31.3% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "spread",
+      "edge": 31.3468771366319,
+      "ev": 0.5984403816993364,
+      "confidence": 95.0,
+      "odds": -110,
+      "line": -7.5,
+      "reasoning": "Model shows 83.7% probability vs market 52.4% (+31.3% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "spread",
+      "edge": 31.3468771366319,
+      "ev": 0.5984403816993364,
+      "confidence": 95.0,
+      "odds": -110,
+      "line": -7.5,
+      "reasoning": "Model shows 83.7% probability vs market 52.4% (+31.3% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "spread",
+      "edge": 17.63988807217801,
+      "ev": 0.3367614995597621,
+      "confidence": 95.0,
+      "odds": -110,
+      "line": -2.0,
+      "reasoning": "Model shows 70.0% probability vs market 52.4% (+17.6% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "spread",
+      "edge": 15.068674120858972,
+      "ev": 0.28171869008562433,
+      "confidence": 95.0,
+      "odds": -115,
+      "line": -1.5,
+      "reasoning": "Model shows 68.6% probability vs market 53.5% (+15.1% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "moneyline",
+      "edge": 12.968319224128432,
+      "ev": 0.272334703706697,
+      "confidence": 95.0,
+      "odds": 110,
+      "line": null,
+      "reasoning": "Model shows 60.6% probability vs market 47.6% (+13.0% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "moneyline",
+      "edge": 12.968319224128432,
+      "ev": 0.272334703706697,
+      "confidence": 95.0,
+      "odds": 110,
+      "line": null,
+      "reasoning": "Model shows 60.6% probability vs market 47.6% (+13.0% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "spread",
+      "edge": 14.42860584690976,
+      "ev": 0.26656237920562087,
+      "confidence": 95.0,
+      "odds": -118,
+      "line": -1.5,
+      "reasoning": "Model shows 68.6% probability vs market 54.1% (+14.4% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "moneyline",
+      "edge": 11.806879038297996,
+      "ev": 0.24204102028510888,
+      "confidence": 95.0,
+      "odds": 105,
+      "line": null,
+      "reasoning": "Model shows 60.6% probability vs market 48.8% (+11.8% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "spread",
+      "edge": 8.72982166535996,
+      "ev": 0.1728847035688934,
+      "confidence": 90.0,
+      "odds": -102,
+      "line": 1.5,
+      "reasoning": "Model shows 59.2% probability vs market 50.5% (+8.7% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "spread",
+      "edge": 8.005358975188503,
+      "ev": 0.1562951038012994,
+      "confidence": 90.0,
+      "odds": -105,
+      "line": 1.5,
+      "reasoning": "Model shows 59.2% probability vs market 51.2% (+8.0% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "spread",
+      "edge": 5.2188817192664665,
+      "ev": 0.0996331964587236,
+      "confidence": 90.0,
+      "odds": -110,
+      "line": 2.0,
+      "reasoning": "Model shows 57.6% probability vs market 52.4% (+5.2% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "moneyline",
+      "edge": 4.06562771274126,
+      "ev": 0.07193033645619162,
+      "confidence": 85.0,
+      "odds": -130,
+      "line": null,
+      "reasoning": "Model shows 60.6% probability vs market 56.5% (+4.1% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "moneyline",
+      "edge": 4.06562771274126,
+      "ev": 0.07193033645619162,
+      "confidence": 85.0,
+      "odds": -130,
+      "line": null,
+      "reasoning": "Model shows 60.6% probability vs market 56.5% (+4.1% edge). Recommend favorite based on statistical advantage."
+    },
+    {
+      "market": "moneyline",
+      "edge": 4.06562771274126,
+      "ev": 0.07193033645619162,
+      "confidence": 85.0,
+      "odds": -130,
+      "line": null,
+      "reasoning": "Model shows 60.6% probability vs market 56.5% (+4.1% edge). Recommend favorite based on statistical advantage."
+    }
+  ]
+}

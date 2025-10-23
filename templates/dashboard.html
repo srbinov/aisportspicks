@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - NBA Betting System{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-body text-center p-5">
+                <i class="fas fa-chart-line fa-4x text-primary mb-4"></i>
+                <h1 class="card-title mb-4">NBA Betting System</h1>
+                <p class="card-text text-muted mb-4">
+                    Get professional betting picks for today's NBA games
+                </p>
+                
+                <div class="d-grid gap-2 d-md-block">
+                    <a href="/plays" class="btn btn-primary btn-lg me-2">
+                        <i class="fas fa-play me-2"></i>
+                        Get Plays
+                    </a>
+                    <button class="btn btn-outline-secondary btn-lg" onclick="showInfo()">
+                        <i class="fas fa-info-circle me-2"></i>
+                        How It Works
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Info Modal -->
+<div class="modal fade" id="infoModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">How It Works</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Our Professional Betting System:</h6>
+                <ul>
+                    <li><strong>AI Analysis:</strong> Advanced algorithms analyze player stats and team matchups</li>
+                    <li><strong>Edge Detection:</strong> Identifies betting opportunities with 3%+ edges</li>
+                    <li><strong>Kelly Criterion:</strong> Mathematical optimal position sizing</li>
+                    <li><strong>Risk Management:</strong> Professional bankroll management</li>
+                    <li><strong>Real-time Data:</strong> Live odds from multiple sportsbooks</li>
+                </ul>
+                <p class="text-muted">
+                    <small>Click "Get Plays" to see today's top betting opportunities!</small>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+function showInfo() {
+    var modal = new bootstrap.Modal(document.getElementById('infoModal'));
+    modal.show();
+}
+</script>
+{% endblock %}

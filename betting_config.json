@@ -1,0 +1,198 @@
+{
+  "bankroll": {
+    "initial_bankroll": 10000.0,
+    "max_daily_exposure_percent": 0.15,
+    "max_weekly_exposure_percent": 0.3,
+    "max_single_bet_percent": 0.05,
+    "max_parlay_stake_percent": 0.03,
+    "min_bet_size": 10.0,
+    "max_bet_size": 1000.0,
+    "kelly_fraction_multiplier": 0.25,
+    "stop_loss_percent": 0.2,
+    "max_consecutive_losses": 5,
+    "bankroll_reset_daily": true,
+    "bankroll_reset_time": "00:00"
+  },
+  "risk_limits": {
+    "max_correlation_exposure": 0.1,
+    "max_portfolio_variance": 0.05,
+    "max_drawdown_period": 30,
+    "volatility_threshold": 0.15,
+    "var_confidence_level": 0.95,
+    "stress_test_scenarios": [
+      {
+        "name": "market_crash",
+        "probability": 0.01,
+        "impact": -0.3
+      },
+      {
+        "name": "model_failure",
+        "probability": 0.05,
+        "impact": -0.15
+      },
+      {
+        "name": "bookmaker_limits",
+        "probability": 0.1,
+        "impact": -0.1
+      }
+    ]
+  },
+  "model": {
+    "min_edge_percentage": 3.0,
+    "min_confidence_level": 60.0,
+    "min_expected_value": 0.05,
+    "max_line_volatility": 0.1,
+    "elo_weight": 0.4,
+    "power_rating_weight": 0.3,
+    "recent_form_weight": 0.2,
+    "matchup_history_weight": 0.1,
+    "home_advantage": 2.5,
+    "rest_advantage": 1.0,
+    "travel_penalty": 1.5,
+    "back_to_back_penalty": 2.0,
+    "usage_rate_weight": 0.4,
+    "matchup_weight": 0.3,
+    "injury_adjustment": 0.1,
+    "ensemble_weights": [
+      0.4,
+      0.3,
+      0.3
+    ],
+    "calibration_window_days": 30,
+    "min_calibration_samples": 50,
+    "calibration_update_frequency": 7
+  },
+  "watchlist": {
+    "min_edge_percentage": 3.0,
+    "min_confidence_level": 60.0,
+    "min_expected_value": 0.05,
+    "max_line_volatility": 0.1,
+    "min_games_remaining_hours": 2,
+    "max_games_remaining_hours": 24,
+    "preferred_markets": [
+      "moneyline",
+      "spread",
+      "total",
+      "player_points",
+      "player_rebounds",
+      "player_assists"
+    ],
+    "excluded_teams": [],
+    "excluded_players": [],
+    "alert_edge_increase": 2.0,
+    "alert_edge_decrease": 2.0,
+    "alert_expiring_hours": 1,
+    "priority_weights": {
+      "edge_percentage": 0.3,
+      "expected_value": 0.25,
+      "confidence_level": 0.2,
+      "time_urgency": 0.15,
+      "market_type": 0.1
+    }
+  },
+  "parlay": {
+    "max_legs": 3,
+    "min_legs": 2,
+    "min_edge_per_leg": 2.0,
+    "min_combined_ev": 0.05,
+    "max_correlation_risk": 0.5,
+    "correlation_penalty_factor": 0.5,
+    "bookmaker_rules": {
+      "fanduel": {
+        "max_legs": 10,
+        "min_legs": 2,
+        "max_stake": 10000,
+        "min_stake": 1,
+        "allowed_correlations": [
+          "different_games"
+        ]
+      },
+      "draftkings": {
+        "max_legs": 12,
+        "min_legs": 2,
+        "max_stake": 10000,
+        "min_stake": 1,
+        "allowed_correlations": [
+          "different_games"
+        ]
+      },
+      "betmgm": {
+        "max_legs": 8,
+        "min_legs": 2,
+        "max_stake": 5000,
+        "min_stake": 1,
+        "allowed_correlations": [
+          "different_games"
+        ]
+      }
+    },
+    "max_parlay_candidates": 20,
+    "portfolio_allocation_limit": 0.1
+  },
+  "data_sources": {
+    "odds_api_key": "ef07aa01aee4bd21a6f36a933729d6dc",
+    "odds_api_base_url": "https://api.the-odds-api.com/v4",
+    "odds_api_rate_limit": 1.0,
+    "espn_base_url": "http://site.api.espn.com/apis/site/v2/sports/basketball/nba",
+    "espn_rate_limit": 0.5,
+    "nba_base_url": "https://stats.nba.com/stats",
+    "nba_rate_limit": 0.3,
+    "odds_update_interval": 300,
+    "injury_update_interval": 600,
+    "lineup_update_interval": 900,
+    "team_rating_update_interval": 3600,
+    "cache_duration": 300,
+    "max_cache_size": 1000
+  },
+  "alerts": {
+    "enable_email_alerts": false,
+    "enable_sms_alerts": false,
+    "enable_webhook_alerts": false,
+    "enable_console_alerts": true,
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "email_username": "",
+    "email_password": "",
+    "email_recipients": [],
+    "twilio_account_sid": "",
+    "twilio_auth_token": "",
+    "twilio_phone_number": "",
+    "sms_recipients": [],
+    "webhook_urls": [],
+    "critical_alerts": [
+      "stop_loss_triggered",
+      "max_consecutive_losses",
+      "daily_exposure_limit",
+      "critical_injury"
+    ],
+    "high_priority_alerts": [
+      "new_high_edge_opportunity",
+      "parlay_opportunity",
+      "line_movement",
+      "injury_update"
+    ]
+  },
+  "system": {
+    "system_name": "Professional Sports Betting System",
+    "version": "1.0.0",
+    "environment": "development",
+    "log_level": "INFO",
+    "log_file": "betting_system.log",
+    "log_max_size": 10485760,
+    "log_backup_count": 5,
+    "database_path": "betting_log.db",
+    "backup_frequency": 24,
+    "backup_retention_days": 30,
+    "enable_performance_monitoring": true,
+    "performance_metrics_interval": 300,
+    "memory_usage_threshold": 0.8,
+    "cpu_usage_threshold": 0.8,
+    "enable_api_authentication": false,
+    "api_key": "",
+    "rate_limiting_enabled": true,
+    "max_requests_per_minute": 60
+  },
+  "created_at": "2025-10-23T13:51:23.041826",
+  "last_updated": "2025-10-23T13:51:23.042823",
+  "config_version": "1.0.0"
+}
